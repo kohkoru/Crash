@@ -14,6 +14,7 @@ TagManager:
   - Continue
   - Win
   - LevelGem
+  - Bullet
   layers:
   - Default
   - TransparentFX

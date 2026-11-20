@@ -1849,7 +1849,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3632985096066ca45a96ad0ac65aca0e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameController
-  player: {fileID: 0}
+  player: {fileID: 2095748138}
   onGameStart:
     m_PersistentCalls:
       m_Calls:

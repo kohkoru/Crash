@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.Events;
 
-public class lives : MonoBehaviour
+public class Lives : MonoBehaviour
 {
     [SerializeField]
     private int startingLives;
@@ -16,7 +16,7 @@ public class lives : MonoBehaviour
     [SerializeField]
     private AvatarController avatarController;
     private int currentLives;
-    private bool isDead => currentLives <= 0;
+    public bool isDead => currentLives <= 0;
     public void initialize()
     {
         currentLives = startingLives;
