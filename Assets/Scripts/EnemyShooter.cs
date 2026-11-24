@@ -11,11 +11,13 @@ public class EnemyShooter : Enemy
     private float fireRate = 2f;
     [SerializeField]
     private float shootTime = 1f;
-    private Lives target;
-
+    [SerializeField]
+    private Vector3 shootOffset;
+    private Invincibility target;
     public void SetTarget(GameObject targetObject)
     {
-        target = targetObject.GetComponent<Lives>();
+        if (target != null) return;
+        target = targetObject.GetComponent<Invincibility>();
         StartCoroutine(Shoot());
     }
 
@@ -27,15 +29,33 @@ public class EnemyShooter : Enemy
     }
     private IEnumerator Shoot()
     {
-        characterAnimation.CrossFade("Throw", 0.1f);
-        while (target != null && !target.isDead)
+        while (target != null)
         {
-            yield return new WaitForSeconds(shootTime);
-            GameObject bullet = PoolManager.Instance.GetObject(bulletPrefab,
-                bulletPivot.position, true);
-            bullet.transform.LookAt(target.transform);
-            bullet.SetActive(true);
+            if (!target.IsGhost)
+            {
+                characterAnimation.CrossFade("Throw", 0.1f);
+                yield return new WaitForSeconds(shootTime);
+                GameObject bullet = PoolManager.Instance.GetObject(bulletPrefab,
+                    bulletPivot.position, true);
+                bullet.transform.LookAt(target.transform);
+                bullet.SetActive(true);
+            }
             yield return new WaitForSeconds(fireRate);
         }
     }
+    private void Update()
+    {
+        if (target != null)
+        {
+            transform.LookAt(new Vector3(target.transform.position.x, transform.position.y,
+                target.transform.position.z));
+        }
+    }
+    public override void Die()
+    {
+        ClearTarget();
+        characterAnimation.CrossFade("idle", 0.1f);
+        base.Die();
+    }
+
 }

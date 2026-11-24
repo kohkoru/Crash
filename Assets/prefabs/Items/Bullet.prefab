@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 8867478786078640653}
   m_Layer: 0
   m_Name: Bullet
-  m_TagString: Untagged
+  m_TagString: Bullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -96,8 +96,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dcff24c271bb5894085dfff4fa378411, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bullet
-  lifeTime: 6
-  speed: 10
+  lifeTime: 5
+  speed: 15
   onDetonate:
     m_PersistentCalls:
       m_Calls:
