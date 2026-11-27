@@ -3,8 +3,6 @@ using UnityEngine.Events;
 public class JumpController : MonoBehaviour
 {
     [SerializeField]
-    private InputController InputController;
-    [SerializeField]
     private CharacterController characterController;
     [SerializeField]
     private UnityEvent onJump;
@@ -34,10 +32,6 @@ public class JumpController : MonoBehaviour
             {
                 verticalVelocity = -2f;
             }
-            if (InputController.Jump)
-            {
-                Jump();
-            }
         }
         else
         {
@@ -45,6 +39,13 @@ public class JumpController : MonoBehaviour
             {
                 verticalVelocity += gravity * Time.deltaTime;
             }
+        }
+    }
+    public void TryJump()
+    {
+        if (characterController.isGrounded)
+        {
+            Jump();
         }
     }
     public void Jump()

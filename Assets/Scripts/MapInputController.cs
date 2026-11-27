@@ -4,23 +4,37 @@ using UnityEngine.Events;
 public class MapInputController : MonoBehaviour
 {
     [SerializeField]
-    private UnityEvent<MapDirection> onInputChanged;
+    private MapPlayerController mapPlayerController;
     [SerializeField]
-    private UnityEvent onSelectLevel;
-    private bool isActive = true;
-    public bool IsActive {set => isActive = value; }
-    private void Update()
+    private UnityEvent<string> onLevelChosen;
+    [SerializeField]
+    private UnityEvent onMapStart;
+    private void Start()
     {
-        if (!isActive) return;
-        if (Input.GetKeyDown(KeyCode.UpArrow) || Input.GetKeyDown(KeyCode.W))
-            onInputChanged.Invoke(MapDirection.Up);
-        if (Input.GetKeyDown(KeyCode.LeftArrow) || Input.GetKeyDown(KeyCode.S))
-            onInputChanged.Invoke(MapDirection.Down);
-        if (Input.GetKeyDown(KeyCode.DownArrow) || Input.GetKeyDown(KeyCode.A))
-            onInputChanged.Invoke(MapDirection.Left);
-        if (Input.GetKeyDown(KeyCode.RightArrow) || Input.GetKeyDown(KeyCode.D))
-            onInputChanged.Invoke(MapDirection.Right);
-        if (Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.Joystick1Button0))
-            onSelectLevel.Invoke();
+        onMapStart.Invoke();
     }
+    public void MovePlayer(MoveDirection direction)
+    {
+        if (mapPlayerController.CurrentLevel == null || !mapPlayerController.CanWalk) return;
+        CheckLevel(mapPlayerController.CurrentLevel.NextLevel, direction);
+        CheckLevel(mapPlayerController.CurrentLevel.PreviousLevel, direction);
+    }
+
+    private void CheckLevel(MapLevelData level, MoveDirection direction)
+    {
+        if (level == null) return;
+        if (level.direction == direction)
+        {
+            mapPlayerController.MoveToLevel(level.level);
+        }
+    }
+
+    public void ChooseLevel()
+    {
+        if (mapPlayerController.CurrentLevel != null)
+        {
+            onLevelChosen?.Invoke(mapPlayerController.CurrentLevel.LevelName);
+        }
+    }
+
 }

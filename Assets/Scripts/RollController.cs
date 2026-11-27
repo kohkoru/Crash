@@ -5,8 +5,6 @@ using System.Collections;
 public class RollController : MonoBehaviour
 {
     [SerializeField]
-    private InputController inputController;
-    [SerializeField]
     private UnityEvent onRoll;
     [SerializeField]
     private float rollDuration = 1f;
@@ -21,9 +19,9 @@ public class RollController : MonoBehaviour
     private bool isRolling = false;
     public bool IsRolling => isRolling;
     private bool canRoll = true;
-    private void Update()
+    public void TryRoll()
     {
-        if (canRoll && !isRolling && inputController.Roll)
+        if (canRoll && !isRolling)
         {
             Roll();
         }
