@@ -12,12 +12,15 @@ public class SceneController : MonoBehaviour
     private Animator fade;
     [SerializeField]
     private string fadeOutAnimationName = "FadeOut";
+    private bool isActived = false;
     private void Start()
     {
         onSceneStarded.Invoke();
     }
     public void GoToSceneWithFade(string sceneName)
     {
+        if (isActived) return;
+        isActived = true;
         StartCoroutine(LoadSceneWithFade(sceneName));
     }
     private IEnumerator LoadSceneWithFade(string sceneName)
