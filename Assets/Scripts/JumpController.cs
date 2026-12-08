@@ -28,7 +28,7 @@ public class JumpController : MonoBehaviour
     {
         if (characterController.isGrounded)
         {
-            if (verticalVelocity > 0)
+            if (verticalVelocity < 0f)
             {
                 verticalVelocity = -2f;
             }

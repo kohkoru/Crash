@@ -69,6 +69,16 @@ public class PlayerCollision : MonoBehaviour
                 }
             }
         }
+        else if (other.CompareTag("Boss"))
+        {
+            if (other.TryGetComponent(out Boss boss))
+            {
+                if (rollController.IsRolling && boss.CurrentState == BossState.Stun)
+                {
+                    other.GetComponent<health>()?.TakeDamage(1);
+                }
+            }
+        }
         else if(other.CompareTag("CheckPoint"))
         {
             if (other.TryGetComponent(out Item item))
@@ -114,9 +124,10 @@ public class PlayerCollision : MonoBehaviour
     }
     private void OnControllerColliderHit(ControllerColliderHit hit)
     {
-        if (hit.collider.CompareTag("Box"))
+        Collider collider = hit.collider;
+        if (collider.CompareTag("Box"))
         {
-            if (hit.collider.TryGetComponent(out Box box))
+            if (collider.TryGetComponent(out Box box))
             {
                 if(IsCharacterOnTop(hit))
                 {
@@ -126,6 +137,17 @@ public class PlayerCollision : MonoBehaviour
                 else if (invincibility.IsInvincible)
                 {
                     box.Break();
+                }
+            }
+        }
+        else if (collider.CompareTag("Boss"))
+        {
+            if (collider.TryGetComponent(out Boss boss))
+            {
+                if (boss.CurrentState != BossState.Dead &&
+                    boss.CurrentState != BossState.Damaged)
+                {
+                    TryHitPlayer();
                 }
             }
         }

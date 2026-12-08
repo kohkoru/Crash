@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections;
+public enum BossState { Idle, Chasing, Attacking, Stun, Damaged, Dead }
 
 public class Boss : MonoBehaviour
 {
@@ -7,8 +8,6 @@ public class Boss : MonoBehaviour
     private BossData bossData;
     [SerializeField]
     private Animator characterAnimator;
-    public enum BossState { Idle, Chasing, Attacking, Stun, Damaged, Dead }
-
     private BossState currentState;
 
     public BossState CurrentState => currentState;
@@ -18,20 +17,38 @@ public class Boss : MonoBehaviour
     private Transform player;
 
     private PlayerCollision playerCollision;
+    private health health;
 
     private void Awake()
     {
         agentFollow = GetComponent<AgentFollow>();
+        health = GetComponent<health>();
+        health.SetMaxHealt(bossData.maxHealth);
         currentState = BossState.Idle;
-        SoundManager.Instance.Play(bossData.appearSound);
+        
+    }
+    private void Start()
+    {
+        health.initialize();
+        SoundManager.instance.Play(bossData.appearSound);
     }
 
     public void SetTarget(Transform target)
     {
+        if (player != null) return;
         player = target;
         agentFollow.SetTarget(target);
         currentState = BossState.Chasing;
         playerCollision = player.GetComponent<PlayerCollision>();
+    }
+    public void RemoveTarget()
+    {
+        StopAllCoroutines();
+        player = null;
+        //agentFollow = Stop();
+        agentFollow.SetTarget(null);
+        currentState = BossState.Idle;
+        characterAnimator.CrossFade("Idle", 0.1f);
     }
 
     private void Update()
@@ -39,6 +56,11 @@ public class Boss : MonoBehaviour
         if (currentState == BossState.Chasing)
         {
             CheckPlayerDistance();
+        }
+        if (currentState == BossState.Attacking)
+        {
+            transform.LookAt(new Vector3(player.position.x, transform.position.y,
+                player.position.z));
         }
     }
 
@@ -59,21 +81,29 @@ public class Boss : MonoBehaviour
 
     private IEnumerator Attack()
     {
-        SoundManager.Instance.Play(bossData.attackSound);
+        SoundManager.instance.Play(bossData.attackSound);
         characterAnimator.CrossFade("Attack", 0.1f);
-        yield return new WaitForSeconds(bossData.attackTime);
+        yield return new WaitForSeconds(bossData.AttackTime);
         if (IsPlayerInRange(bossData.damageRange))
         {
+            PoolManager.Instance.GetObject(bossData.attackParticles, transform.position);
             playerCollision.TryHitPlayer();
         }
         yield return characterAnimator.WaitForCurrentAnimation();
-        StartCoroutine(Stun());
+        if (bossData.CanBeStunned)
+        {
+            StartCoroutine(Stun());
+        }
+        else
+        {
+            SetChase();
+        }
     }
 
     private IEnumerator Stun()
     {
         PoolManager.Instance.GetObject(bossData.stunParticles, transform.position);
-        SoundManager.Instance.Play(bossData.stunSound);
+        SoundManager.instance.Play(bossData.stunSound);
         currentState = BossState.Stun;
         characterAnimator.CrossFade("Stun", 0.1f);
         yield return new WaitForSeconds(bossData.stunTime);
@@ -89,7 +119,7 @@ public class Boss : MonoBehaviour
     private IEnumerator Damaged()
     {
         PoolManager.Instance.GetObject(bossData.hitParticles, transform.position);
-        SoundManager.Instance.Play(bossData.damageSound);
+        SoundManager.instance.Play(bossData.damageSound);
         currentState = BossState.Damaged;
         characterAnimator.CrossFade("Hit", 0.1f);
         yield return characterAnimator.WaitForCurrentAnimation();
@@ -108,6 +138,6 @@ public class Boss : MonoBehaviour
         StopAllCoroutines();
         currentState = BossState.Dead;
         characterAnimator.CrossFade("Die", 0.1f);
-        SoundManager.Instance.Play(bossData.deathSound);
+        SoundManager.instance.Play(bossData.deathSound);
     }
 }

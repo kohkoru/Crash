@@ -17,14 +17,15 @@ MonoBehaviour:
   deathParticles: {fileID: 54974203927413661, guid: 4e65d7c90c1d27d44a93135023da97ee, type: 3}
   stunParticles: {fileID: 1534809035531448568, guid: 8510f9e03d04d4349a93d96475c08bfb, type: 3}
   maxHealth: 3
-  attackRange: 1
-  damageRange: 1.5
-  moveSpeed: 5
-  AttackTime: 0
-  stunTime: 0
+  attackRange: 10
+  damageRange: 15
+  moveSpeed: 20
+  AttackTime: 1
+  stunTime: 3
   appearSound: Appear
   chaseSound: Chase
   attackSound: Attack
   damageSound: Damage
   deathSound: Death
   stunSound: Stun
+  stunProbability: 0.5
