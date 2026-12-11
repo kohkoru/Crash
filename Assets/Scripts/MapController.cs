@@ -8,10 +8,10 @@ public class MapController : MonoBehaviour
     [SerializeField]
     private UnityEvent<string> onLevelChosen;
     [SerializeField]
-    private UnityEvent onMapStart;
+    private UnityEvent onApStart;
     private void Start()
     {
-        onMapStart?.Invoke();
+        onApStart.Invoke();
     }
     public void MovePlayer(MoveDirection direction)
     {
@@ -21,7 +21,7 @@ public class MapController : MonoBehaviour
     }
     private void CheckLevel(MapLevelData level, MoveDirection direction)
     {
-        if (level == null || level.enabled || level.level == null) return;
+        if (level == null || !level.enabled || level.level == null) return;
         if (level.direction == direction)
         {
             mapPlayerController.MoveToLevel(level.level);

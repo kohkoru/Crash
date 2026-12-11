@@ -19,9 +19,9 @@ MonoBehaviour:
   maxHealth: 3
   attackRange: 10
   damageRange: 15
-  moveSpeed: 20
+  moveSpeed: 40
   AttackTime: 1
-  stunTime: 3
+  stunTime: 4
   appearSound: Appear
   chaseSound: Chase
   attackSound: Attack
