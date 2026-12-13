@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 797923865788718509}
+  - component: {fileID: 8548830845585731879}
   - component: {fileID: 8676973472753062292}
   - component: {fileID: 4412605133218874114}
   m_Layer: 0
@@ -36,6 +37,33 @@ Transform:
   - {fileID: 8440283630687333531}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!54 &8548830845585731879
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1681448098450773729}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!65 &8676973472753062292
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -55,8 +83,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 11.7446995, y: 12.797279, z: 6.0602226}
-  m_Center: {x: 0.17207718, y: 6.35371, z: 0.04018116}
+  m_Size: {x: 11, y: 12, z: 6}
+  m_Center: {x: 0.17, y: 6, z: 0.04}
 --- !u!114 &4412605133218874114
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -69,7 +97,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ba3d3291f5bdd0f43a66e8d0ce3dcde6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Walker
-  characterAnimation: {fileID: 0}
+  characterAnimation: {fileID: 5866666021909216657, guid: 1b69a79e86adce044b1e3e8fcb47482f, type: 3}
   hitParticles: {fileID: 7338127528346388608, guid: 046b3d49059ae36439174a4525e575fc, type: 3}
   startPoint: {fileID: 4906074752957060221}
   endPoint: {fileID: 8440283630687333531}
@@ -100,7 +128,7 @@ Transform:
   m_GameObject: {fileID: 2998599308767979531}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -51.149998, y: 3.6499999, z: 0}
+  m_LocalPosition: {x: -51.149998, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -131,7 +159,7 @@ Transform:
   m_GameObject: {fileID: 8618381392157320610}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.61000013, y: 3.6499999, z: 0}
+  m_LocalPosition: {x: -0.61000013, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

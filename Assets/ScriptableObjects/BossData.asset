@@ -28,4 +28,4 @@ MonoBehaviour:
   damageSound: Damage
   deathSound: Death
   stunSound: Stun
-  stunProbability: 0.5
+  stunProbability: 0.7
