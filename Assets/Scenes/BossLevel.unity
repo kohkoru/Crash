@@ -414,7 +414,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &37307072
 Transform:
   m_ObjectHideFlags: 0
@@ -424,7 +424,7 @@ Transform:
   m_GameObject: {fileID: 37307071}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.7, z: 0}
+  m_LocalPosition: {x: 0, y: -1.1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -740,7 +740,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!95 &195732836
 Animator:
   serializedVersion: 7
@@ -1845,6 +1845,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Avatar1
       objectReference: {fileID: 0}
+    - target: {fileID: 448176869405481282, guid: ac34f13b899e6bc4e88f75e73afecc6a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2735711828777587036, guid: ac34f13b899e6bc4e88f75e73afecc6a, type: 3}
       propertyPath: target
       value: 
@@ -2790,6 +2794,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Avatar2
       objectReference: {fileID: 0}
+    - target: {fileID: 6370145116874192882, guid: 1fe882897a0afaa469b1f148b43de8fe, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6401548163733666817, guid: 1fe882897a0afaa469b1f148b43de8fe, type: 3}
       propertyPath: m_LocalPosition.x
       value: -9.219999
@@ -3404,7 +3412,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2123175651356843537, guid: 1216af3d6d2a19b4e9b08fb588bfcf41, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8378661825273402658, guid: 1216af3d6d2a19b4e9b08fb588bfcf41, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3412,7 +3420,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8378661825273402658, guid: 1216af3d6d2a19b4e9b08fb588bfcf41, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.7
+      value: -1.1
       objectReference: {fileID: 0}
     - target: {fileID: 8378661825273402658, guid: 1216af3d6d2a19b4e9b08fb588bfcf41, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3846,7 +3854,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &995388997
 Transform:
   m_ObjectHideFlags: 0
@@ -3856,7 +3864,7 @@ Transform:
   m_GameObject: {fileID: 995388996}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: -44.500004, y: 44.6, z: -9.422287}
+  m_LocalPosition: {x: -44.500004, y: 42.8, z: -9.422287}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -4961,7 +4969,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2123175651356843537, guid: 1216af3d6d2a19b4e9b08fb588bfcf41, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8378661825273402658, guid: 1216af3d6d2a19b4e9b08fb588bfcf41, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4969,7 +4977,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8378661825273402658, guid: 1216af3d6d2a19b4e9b08fb588bfcf41, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.7
+      value: -1.1
       objectReference: {fileID: 0}
     - target: {fileID: 8378661825273402658, guid: 1216af3d6d2a19b4e9b08fb588bfcf41, type: 3}
       propertyPath: m_LocalPosition.z
@@ -6158,7 +6166,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2123175651356843537, guid: 1216af3d6d2a19b4e9b08fb588bfcf41, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8378661825273402658, guid: 1216af3d6d2a19b4e9b08fb588bfcf41, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6166,7 +6174,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8378661825273402658, guid: 1216af3d6d2a19b4e9b08fb588bfcf41, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.7
+      value: -1.1
       objectReference: {fileID: 0}
     - target: {fileID: 8378661825273402658, guid: 1216af3d6d2a19b4e9b08fb588bfcf41, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7681,7 +7689,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2123175651356843537, guid: 1216af3d6d2a19b4e9b08fb588bfcf41, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8378661825273402658, guid: 1216af3d6d2a19b4e9b08fb588bfcf41, type: 3}
       propertyPath: m_LocalPosition.x
@@ -7689,7 +7697,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8378661825273402658, guid: 1216af3d6d2a19b4e9b08fb588bfcf41, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.7
+      value: -1.1
       objectReference: {fileID: 0}
     - target: {fileID: 8378661825273402658, guid: 1216af3d6d2a19b4e9b08fb588bfcf41, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7997,18 +8005,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 505280232}
-        m_TargetAssemblyTypeName: SoundManager, Assembly-CSharp
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: PlayerDIe
-          m_BoolArgument: 0
-        m_CallState: 2
       - m_Target: {fileID: 240022743}
         m_TargetAssemblyTypeName: Invincibility, Assembly-CSharp
         m_MethodName: Kill
@@ -8085,6 +8081,30 @@ MonoBehaviour:
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 505280232}
+        m_TargetAssemblyTypeName: SoundManager, Assembly-CSharp
+        m_MethodName: StopMusic
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 505280232}
+        m_TargetAssemblyTypeName: SoundManager, Assembly-CSharp
+        m_MethodName: PlayMusic
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Win-song
           m_BoolArgument: 0
         m_CallState: 2
   onLoseLife:

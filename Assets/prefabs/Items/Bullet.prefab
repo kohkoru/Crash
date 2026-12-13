@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 8563933994376729526}
   - component: {fileID: 7378773748625513740}
   - component: {fileID: 8867478786078640653}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Bullet
   m_TagString: Bullet
   m_Icon: {fileID: 0}
@@ -191,9 +191,37 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: -7272911518199237601, guid: 04e3441f305b2a3418d61e392729e2ae, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: -6907160418237790625, guid: 04e3441f305b2a3418d61e392729e2ae, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: -6303116636865536453, guid: 04e3441f305b2a3418d61e392729e2ae, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: -900840116002235059, guid: 04e3441f305b2a3418d61e392729e2ae, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 04e3441f305b2a3418d61e392729e2ae, type: 3}
       propertyPath: m_Name
       value: Bullet
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 04e3441f305b2a3418d61e392729e2ae, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 4820542772251406005, guid: 04e3441f305b2a3418d61e392729e2ae, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7330754830910320076, guid: 04e3441f305b2a3418d61e392729e2ae, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

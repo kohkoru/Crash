@@ -13,12 +13,16 @@ public class MapController : MonoBehaviour
     {
         onApStart.Invoke();
     }
-    public void MovePlayer(MoveDirection direction)
+        public void MovePlayer(MoveDirection direction)
     {
         if (mapPlayerController.CurrentLevel == null || !mapPlayerController.CanWalk) return;
-        CheckLevel(mapPlayerController.CurrentLevel.NextLevel, direction);
-        CheckLevel(mapPlayerController.CurrentLevel.PreviousLevel, direction);
+        if (direction == MoveDirection.Right)
+            CheckLevel(mapPlayerController.CurrentLevel.NextLevel, direction);
+        if (direction == MoveDirection.Left)
+            CheckLevel(mapPlayerController.CurrentLevel.PreviousLevel, direction);
     }
+
+
     private void CheckLevel(MapLevelData level, MoveDirection direction)
     {
         if (level == null || !level.enabled || level.level == null) return;

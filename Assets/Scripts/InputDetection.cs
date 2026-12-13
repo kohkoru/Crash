@@ -41,6 +41,6 @@ public class InputDetection : MonoBehaviour
                 return true;
             }
         }
-        return true;
+        return false;
     }
 }
