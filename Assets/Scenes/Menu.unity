@@ -232,7 +232,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
   fade: {fileID: 4376717880812296613}
-  fadeOutAnimationName: Fadeout
+  fadeOutAnimationName: FadeOut
 --- !u!4 &137873545
 Transform:
   m_ObjectHideFlags: 0
@@ -1154,7 +1154,7 @@ RectTransform:
   m_GameObject: {fileID: 1038050627}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 3.9523, y: 10.36, z: 3.9523}
+  m_LocalScale: {x: 2.485048, y: 6.513953, z: 2.485048}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 934781716}
@@ -1162,7 +1162,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -415, y: -313}
+  m_AnchoredPosition: {x: -354, y: -86}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1038050629
@@ -1679,7 +1679,7 @@ RectTransform:
   m_GameObject: {fileID: 1591501968}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 10.915016, y: 3.656085, z: 4.500296}
+  m_LocalScale: {x: 6.8629255, y: 2.2988, z: 2.829606}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1338006672}
@@ -1687,7 +1687,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -374, y: 38}
+  m_AnchoredPosition: {x: -374, y: 114}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1591501970
@@ -1932,7 +1932,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3103444831372309202, guid: 6ba2abf362896444eafe57dbcb9901a5, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8381875812263300940, guid: 6ba2abf362896444eafe57dbcb9901a5, type: 3}
       propertyPath: m_Pivot.x
